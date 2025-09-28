@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <title>شركة أقلام - تسجيل الدخول</title>
+
+  <!-- Bootstrap -->
+
+  <link href="..//css/bootstrap.min.css" rel="stylesheet">
+  
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body class="bg-light">
+
+<main class="container my-5">
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-5">
+
+      <div class="card shadow-sm">
+
+        <div class="card-body">
+
+          <h3 class="h5 mb-4 text-center">تسجيل الدخول</h3>
+
+          <form class="needs-validation" novalidate>
+
+            <div class="mb-3">
+
+              <label class="form-label">البريد الإلكتروني</label>
+
+              <input type="email" class="form-control" placeholder="example@email.com" required>
+
+
+            </div>
+
+            <div class="mb-3">
+
+              <label class="form-label">كلمة المرور</label>
+
+              <input type="password" class="form-control" minlength="6" placeholder="******" required>
+
+
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+
+          </form>
+
+          <div class="text-center mt-3">
+
+            <small>ليس لديك حساب؟ <a href="register.html">إنشاء حساب</a></small>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</main>
+
+<!-- Bootstrap JS -->
+
+<script src="..//js/bootstrap.bundle.min.js"></script>
+
+<!-- Validation Script -->
+
+<script>
+
+(() => {
+
+  'use strict'
+
+  const forms = document.querySelectorAll('.needs-validation')
+
+  Array.from(forms).forEach(form => {
+
+    form.addEventListener('submit', event => {
+
+      if (!form.checkValidity()) {
+
+        event.preventDefault()
+
+        event.stopPropagation()
+
+      }
+
+      form.classList.add('was-validated')
+
+    }, false)
+
+  })
+
+})();
+
+</script>
+
+</body>
+
+</html>
+

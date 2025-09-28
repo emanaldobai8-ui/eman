@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="utf-8" />
+
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>شركة أقلام — الرئيسية</title>
+
+  <!-- Bootstrap CSS -->
+
+  <link href="..//css/bootstrap-grid.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+
+  <link rel="stylesheet" href="..//css/bootstrap.min.css">
+
+  <!-- Custom CSS -->
+
+  <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+ <!-- Toast Notification -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999">
+
+  <div id="liveToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+
+    <div class="d-flex">
+
+      <div class="toast-body">
+
+        ✅ تم إرسال طلبك بنجاح!
+
+      </div>
+
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="إغلاق"></button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- زر للتجربة -->
+
+<div class="text-center my-5">
+
+  <button class="btn btn-primary" id="showToast">جرب الإشعار</button>
+
+</div>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+  const toastTrigger = document.getElementById('showToast');
+
+  const toastLive = document.getElementById('liveToast');
+
+  if (toastTrigger) {
+
+    toastTrigger.addEventListener('click', () => {
+
+      const toast = new bootstrap.Toast(toastLive);
+
+      toast.show();
+
+    });
+
+  }
+
+</script>
+
+<script src="../css/bootstrap.min.css"></script>
+
+<header class="bg-primary text-white p-3">
+
+  <div class="container d-flex align-items-center justify-content-between">
+
+    <div class="d-flex align-items-center">
+
+      <h1 class="ms-3 h4 mb-0">شركة سماء اليمن </h1>
+
+    </div>
+
+    <nav>
+
+      <a class="text-white me-3" href="index.html">الرئيسية</a>
+
+      <a class="text-white me-3" href="about.html">من نحن</a>
+
+      <a class="text-white me-3" href="services.html">خدمات</a>
+
+      <a class="text-white me-3" href="portfolio.html">أعمالنا</a>
+
+      <a class="text-white me-3" href="contact.html">تواصل معنا</a>
+        <!-- أزرار تسجيل الدخول/إنشاء حساب -->
+
+  <a href="login.html" class="btn btn-light btn-sm ms-2">تسجيل الدخول</a>
+
+  <a href="register.html" class="btn btn-outline-light btn-sm ms-2">إنشاء حساب</a>
+
+</nav>
+
+    </nav>
+
+  </div>
+
+</header>
+
+<main class="container my-5">
+
+  <!-- Hero & WowSlider placeholder -->
+
+  <section id="hero" class="mb-4">
+
+    <!-- إذا استخدمت WowSlider قم بلصق الشيفرة المصدرة هنا -->
+
+    <div id="wowslider-placeholder" class="mb-3">
+
+      <img src="../images/picuter8.png" class="img-fluid rounded" alt="hero">
+
+    </div>
+
+  </section>
+
+  <section id="services" class="mb-5">
+  <h2>خدماتنا</h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+
+      <div class="service-box">
+
+        <i class="fas fa-pencil-alt"></i>
+
+        <h3>تصميم أقلام مخصصة</h3>
+
+        <p>نصمم تصاميم علب وأقلام خاصة تناسب علامتك التجارية أو شركتك.</p>
+
+      </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+      <div class="service-box">
+
+        <i class="fas fa-box"></i>
+
+        <h3>التغليف والطباعة</h3>
+
+        <p>حلول تغليف وطباعات إبداعية تعكس هوية منتجاتك بشكل احترافي.</p>
+
+      </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+      <div class="service-box">
+
+        <i class="fas fa-truck"></i>
+
+        <h3>التوزيع والتوصيل</h3>
+
+        <p>خدمات توزيع مرنة وسريعة لضمان وصول منتجاتك لعملائك بأفضل شكل.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="mt-4">
+
+    <a href="contact.html" class="btn btn-success btn-lg">اطلب عرض أسعار</a>
+
+  </div>
+
+  <!-- أزرار المودال الجديدة أسفل خدماتنا مباشرة -->
+  <div class="text-center my-4">
+    <button type="button" class="btn btn-info me-2" data-bs-toggle="modal" data-bs-target="#loadDataModal">
+      تحميل البيانات
+    </button>
+    <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#restoreDataModal">
+      استعادة البيانات
+    </button>
+  </div>
+
+</section>
+
+
+
+
+
+
+<!-- Modal (Bootstrap) -->
+
+<div class="modal fade" id="quoteModal" tabindex="-1" aria-hidden="true">
+
+  <div class="modal-dialog">
+
+    <div class="modal-content">
+
+      <form id="quoteForm" class="needs-validation" novalidate>
+
+        <div class="modal-header">
+
+          <h5 class="modal-title">طلب عرض أسعار</h5>
+
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        </div>
+
+        <div class="modal-body">
+
+          <div class="mb-3">
+
+            <label class="form-label">الاسم</label>
+
+            <input required type="text" class="form-control" name="name">
+
+            <div class="invalid-feedback">الرجاء إدخال الاسم.</div>
+
+          <div class="mb-3">
+
+          </div>
+
+            <label class="form-label">البريد الإلكتروني</label>
+
+            <input required type="email" class="form-control" name="email">
+
+            <div class="invalid-feedback">أدخل بريد إلكتروني صالح.</div>
+
+          </div>
+
+          </div>
+
+          <div class="mb-3">
+
+            <label class="form-label">ملاحظة</label>
+
+            <textarea class="form-control" name="note" rows="3"></textarea>
+
+        </div>
+
+    </div>
+
+        <div class="modal-footer">
+
+          <button type="submit" class="btn btn-primary">إرسال</button>
+
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button>
+
+        </div>
+
+      </form>
+
+  </div>
+
+</div>
+
+<!-- مودال تحميل البيانات -->
+<div class="modal fade" id="loadDataModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">تحميل البيانات</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+      </div>
+      <div class="modal-body">
+        ✅ تم تحميل البيانات بنجاح!
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- مودال استعادة البيانات -->
+<div class="modal fade" id="restoreDataModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">استعادة البيانات</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+      </div>
+      <div class="modal-body">
+        ❌ فشل استعادة البيانات!
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========================= -->
+<!-- Carousel CSS فقط -->
+<!-- ========================= -->
+<div class="carousel-container my-5">
+  <div class="carousel-slide">
+    <img src="../images/picuter.jpg" alt="الوان ">
+    <img src="../images/picuter1.jpg" alt=" اقلام">
+    <img src="../images/picuter2.jpg" alt=" الوان شمعي">
+  </div>
+</div>
+
+<!-- Bootstrap JS + Popper + jQuery -->
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="../js/bootstrap.bundle.min.js"></script>
+
+<!-- Main JS -->
+
+<script src="../js/main.js"></script>
+
+<!--start footer-->
+        <div class="footer">
+            <div class="container">
+                <ul>
+                       <span>  <small>© شركة سماءاليمن جميع الحقوق محفوظة 2025</small>
+</span>
+                    <li><img src="../images/fgh.jpg" /></li>
+                    <li><img src="../images/hatp.png" /> </li>
+                    <li><img src="../images/totr.jpg" /> </li>
+                    <li><img src="../images/fsp.png" /> </li>
+                </ul>
+            </div>
+        </div>
+        <!--end footer-->
+  
+</body>
+
+</html>
+
